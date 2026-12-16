@@ -71,6 +71,7 @@ Cambridge Institute of Technology, Bengaluru
 - GitHub: [VikasMGowda](https://github.com/VikasMGowda)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/vikasmgowda8/)
 - Email: [vikasmgowda08@gmail.com](mailto:vikasmgowda08@gmail.com)
+
 ## 🐍 Contribution Activity
 
 <div align="center">
