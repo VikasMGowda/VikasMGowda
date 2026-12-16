@@ -73,9 +73,17 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VikasMGowda&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=VikasMGowda&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img height="165"
+src="https://github-readme-stats.vercel.app/api?username=VikasMGowda&show_icons=true&theme=tokyonight&hide_border=true&v=2"
+alt="GitHub Statistics" />
+
+
+
+<img height="165"
+src="https://streak-stats.demolab.com/?user=VikasMGowda&theme=tokyonight&hide_border=true"
+alt="GitHub Streak" />
+
 
 <br/>
 
