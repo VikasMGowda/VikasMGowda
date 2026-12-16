@@ -1,0 +1,23 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 50px;
+    background-color: white;
+    color: black;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+}
+
+.dark {
+    background-color: #222;
+    color: white;
+}
