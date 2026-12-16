@@ -1,18 +1,30 @@
 
-let count = 0;
+name: Generate Contribution Snake
 
-function changeText() {
-    document.getElementById("message").innerText =
-        "Welcome! Website is interactive.";
-}
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
-function increaseCount() {
-    count++;
+permissions:
+  contents: write
 
-    document.getElementById("count").innerText =
-        "Count: " + count;
-}
+jobs:
+  generate:
+    runs-on: ubuntu-latest
 
-function toggleTheme() {
-    document.body.classList.toggle("dark");
-}
+    steps:
+      - name: Generate snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: VikasMGowda
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
