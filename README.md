@@ -74,13 +74,20 @@ Cambridge Institute of Technology, Bengaluru
 
 2022–2026 | CGPA: 7.95 / 10
 
+
 ## 🐍 Contribution Activity
 
-\<div align="center">
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/VikasMGowda/VikasMGowda/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/VikasMGowda/VikasMGowda/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/VikasMGowda/VikasMGowda/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
-\<img src="[https://raw.githubusercontent.com/VikasMGowda/output/main/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/VikasMGowda/output/main/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake Animation" />
-
-\</div>
 
 ## 🤝 Let's Connect
 
