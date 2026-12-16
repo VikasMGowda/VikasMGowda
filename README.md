@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi there, I'm Vikas M Gowda 👋
 
-<!--
-**VikasMGowda/VikasMGowda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer | Java | Python | SQL
 
-Here are some ideas to get you started:
+I'm an Information Science and Technology engineering student passionate about software development, problem-solving, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 I'm working on improving my software development skills.
+- 🌱 I'm currently learning Java, Python, SQL, Data Structures and Algorithms.
+- 👯 I'm interested in collaborating on software development projects.
+- 💬 Ask me about Java, Python, SQL, and programming fundamentals.
+- 📫 Connect with me through [LinkedIn](YOUR_LINKEDIN_URL).
+- ⚡ I enjoy building projects and exploring new technologies.
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- Python
+
+**Web Technologies**
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- Microsoft SQL Server
+- SQL
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Power BI
+- Excel
+
+### 🚀 Featured Projects
+
+- **Email Spam Detection:** Machine learning project using Python and Scikit-learn.
+- **Music Recommendation System:** Recommends music based on user behaviour.
+- **Phone Directory Application:** Contact management application using Python and Streamlit.
+
+### 📊 GitHub
+
+[![GitHub Profile](https://github-readme-stats.vercel.app/api?username=VikasMGowda&show_icons=true&theme=tokyonight)](https://github.com/VikasMGowda)
+
+### 🤝 Connect With Me
+
+- GitHub: [VikasMGowda](https://github.com/VikasMGowda)
+- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+
+---
+⭐ *Always learning, always building, always improving.*
+
 -->
