@@ -16,9 +16,9 @@
 </a>
 
 
-<a href="mailto:vikasmgowda08@gmail.com" title="Send me an email">
-  <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" />
-</a>
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=vikasmgowda08@gmail.com)
+
 
 </div>
 
