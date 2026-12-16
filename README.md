@@ -8,7 +8,7 @@ I'm an Information Science and Technology engineering student passionate about s
 - 🌱 I'm currently learning Java, Python, SQL, Data Structures and Algorithms.
 - 👯 I'm interested in collaborating on software development projects.
 - 💬 Ask me about Java, Python, SQL, and programming fundamentals.
-- 📫 Connect with me through [LinkedIn](YOUR_LINKEDIN_URL).
+- 📫 Connect with me through [LinkedIn](https://www.linkedin.com/in/vikasmgowda8/).
 - ⚡ I enjoy building projects and exploring new technologies.
 
 ### 🛠️ Technical Skills
@@ -46,7 +46,7 @@ I'm an Information Science and Technology engineering student passionate about s
 ### 🤝 Connect With Me
 
 - GitHub: [VikasMGowda](https://github.com/VikasMGowda)
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [vikasmgowda8](https://www.linkedin.com/in/vikasmgowda8/)
 
 ---
 ⭐ *Always learning, always building, always improving.*
