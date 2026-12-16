@@ -1,14 +1,26 @@
 # 👋 Hi, I'm Vikas M Gowda
 
-\<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Forward+Deployed+Engineer;Software+Developer;AI+Application+Developer;Java+%7C+Python+%7C+Full+Stack](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Forward+Deployed+Engineer;Software+Developer;AI+Application+Developer;Java+%7C+Python+%7C+Full+Stack)" alt="Typing Animation" />
+<div align="center">
 
-**Software Development | AI Engineering | Full Stack Development**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Forward+Deployed+Engineer;Software+Developer;AI+Application+Developer;Java+%7C+Python+%7C+Full+Stack" alt="Typing Animation" />
 
-\<a href="[https://github.com/VikasMGowda](https://github.com/VikasMGowda)"> \<img src="[https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/vikasmgowda8/](https://www.linkedin.com/in/vikasmgowda8/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="mailto\:vikasmgowda08\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" /> \</a>
+<strong>Software Development | AI Engineering | Full Stack Development</strong>
 
-\</div>
+<a href="https://github.com/VikasMGowda">
+  <img src="https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+
+<a href="https://www.linkedin.com/in/vikasmgowda8/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+</a>
+
+<a href="mailto:vikasmgowda08@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
+</a>
+
+</div>
+
 
 ---
 
@@ -24,11 +36,13 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 
 ## 🛠️ Tech Stack
 
-\<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=java,python,ts,js,react,spring,html,css,mysql,mongodb,git,github,docker,aws](https://skillicons.dev/icons?i=java,python,ts,js,react,spring,html,css,mysql,mongodb,git,github,docker,aws)" alt="Technology Stack" />
+<div align="center">
 
-\</div>
+<img src="https://skillicons.dev/icons?i=java,python,ts,js,react,spring,html,css,mysql,mongodb,git,github,docker,aws" alt="Technology Stack" />
+
+</div>
+
 
 ## 🧠 Featured Projects
 
@@ -56,15 +70,18 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 
 ## 📈 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=VikasMGowda&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=VikasMGowda\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VikasMGowda&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=VikasMGowda&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=VikasMGowda\&theme=tokyonight\&hide_border=true)" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=VikasMGowda&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VikasMGowda&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=VikasMGowda\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<br/>
 
-\</div>
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VikasMGowda&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
 
 ## 🎓 Education
 
