@@ -6,7 +6,17 @@
 
 ### Software Development | AI Engineering | Full Stack Development
 
-\<p> \<a href="[https://github.com/VikasMGowda](https://github.com/VikasMGowda)"> \<img src="[https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/vikasmgowda8/](https://www.linkedin.com/in/vikasmgowda8/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="mailto\:vikasmgowda08\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \</p>
+\<p>
+\<a href="[https://github.com/VikasMGowda](https://github.com/VikasMGowda)">
+\<img src="[https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-VikasMGowda-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/vikasmgowda8/](https://www.linkedin.com/in/vikasmgowda8/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\</a>
+\<a href="mailto\:vikasmgowda08\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\</p>
 
 \<img src="[https://komarev.com/ghpvc/?username=VikasMGowda&style=for-the-badge&color=0e75b6](https://komarev.com/ghpvc/?username=VikasMGowda\&style=for-the-badge\&color=0e75b6)" alt="Profile Views" />
 
@@ -38,9 +48,7 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 
 ### Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" /> \</p>
 
 ### Backend Development & Databases
 
@@ -50,13 +58,7 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 
 ### AI & Generative AI
 
-\<p>
-\<img src="[https://img.shields.io/badge/LLMs-Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/LLMs-Generative%20AI-8A2BE2?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0E9F6E?style=for-the-badge](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0E9F6E?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge&logo=chainlink](https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge\&logo=chainlink)" />
-\<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-5B45A5?style=for-the-badge](https://img.shields.io/badge/ChromaDB-Vector%20Database-5B45A5?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/AI%20Agents-Development-0078D4?style=for-the-badge](https://img.shields.io/badge/AI%20Agents-Development-0078D4?style=for-the-badge)" />
-\</p>
+\<p> \<img src="[https://img.shields.io/badge/LLMs-Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/LLMs-Generative%20AI-8A2BE2?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0E9F6E?style=for-the-badge](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0E9F6E?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge&logo=chainlink](https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge\&logo=chainlink)" /> \<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-5B45A5?style=for-the-badge](https://img.shields.io/badge/ChromaDB-Vector%20Database-5B45A5?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/AI%20Agents-Development-0078D4?style=for-the-badge](https://img.shields.io/badge/AI%20Agents-Development-0078D4?style=for-the-badge)" /> \</p>
 
 ### DevOps & Tools
 
@@ -80,8 +82,7 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 - Deployed an open-source LLM using Docker on AWS without paid LLM APIs.
 - Implemented an agent step to collect state, income and category before suggesting schemes.
 
-\<details>
-\<summary>🔍 Technical Highlights\</summary>
+\<details> \<summary>🔍 Technical Highlights\</summary>
 
 - Document indexing and processing.
 - Embeddings and vector search.
@@ -104,8 +105,7 @@ I'm a 2026 Information Science and Engineering graduate passionate about buildin
 - Developed trainer dashboards showing batch-wise weak topics.
 - Deployed using AWS and GitHub Actions CI/CD.
 
-\<details>
-\<summary>🔍 Technical Highlights\</summary>
+\<details> \<summary>🔍 Technical Highlights\</summary>
 
 - Java backend development.
 - REST API integration.
@@ -196,13 +196,9 @@ Cambridge Institute of Technology, Bengaluru
 \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
 \</a>
 
-\<a href="[https://www.linkedin.com/in/vikasmgowda8/](https://www.linkedin.com/in/vikasmgowda8/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
+\<a href="[https://www.linkedin.com/in/vikasmgowda8/](https://www.linkedin.com/in/vikasmgowda8/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a>
 
-\<a href="mailto\:vikasmgowda08\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail)" />
-\</a>
+\<a href="mailto\:vikasmgowda08\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail)" /> \</a>
 
 \</div>
 
