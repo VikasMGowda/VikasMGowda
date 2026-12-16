@@ -15,8 +15,9 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
 </a>
 
-<a href="mailto:vikasmgowda08@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
+
+<a href="mailto:vikasmgowda08@gmail.com" title="Send me an email">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" />
 </a>
 
 </div>
@@ -114,8 +115,10 @@ Cambridge Institute of Technology, Bengaluru
 
 ---
 
-\<div align="center">
 
-**"Building intelligent solutions, one commit at a time."** 🚀
+<div align="center">
 
-\</div>
+<strong>"Building intelligent solutions, one commit at a time."</strong> 🚀
+
+</div>
+
